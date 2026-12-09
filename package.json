@@ -1,7 +1,7 @@
 {
   "name": "tizenportal-no-site-hints",
   "appName": "TizenPortal \u2013 No Site Hints",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "Universal Tizen Browser Shell",
   "type": "module",
   "packageType": "mods",
